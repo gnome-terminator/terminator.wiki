@@ -1,0 +1,19 @@
+To keep an eye on distributions and their patches and issues I'm collecting a bunch of Links here.
+
+## Debian
+
+* [Package Tracker](https://tracker.debian.org/pkg/terminator)
+* [Packaging Source](https://salsa.debian.org/python-team/applications/terminator)
+* [Bugs](https://bugs.debian.org/cgi-bin/pkgreport.cgi?repeatmerged=no&src=terminator)
+
+## Ubuntu
+
+**Note:** Ubuntu is mainly copying the current packages from Debian.
+
+* [Launchpad Ubuntu package](https://launchpad.net/ubuntu/+source/terminator)
+* [Bugs](https://bugs.launchpad.net/ubuntu/+source/terminator/+bugs)
+
+## Fedora
+
+* [Package Source](https://src.fedoraproject.org/rpms/terminator)
+* [Bugzilla](https://bugzilla.redhat.com/buglist.cgi?component=terminator&product=Fedora)
