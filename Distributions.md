@@ -24,8 +24,14 @@ Contact: [@mattrose](https://github.com/mattrose), [@dmaphy](https://github.com/
 
 ## Archlinux
 
-Contact: @grazzolini
+Contact: [@grazzolini](https://github.com/grazzolini)
 
 * [Package Info](https://www.archlinux.org/packages/community/any/terminator/)
 * [Git](https://git.archlinux.org/svntogit/community.git/tree/trunk?h=packages/terminator)
 * [Bugs](https://bugs.archlinux.org/?project=5&string=terminator)
+
+## Gentoo
+
+* [Package Info](https://packages.gentoo.org/packages/x11-terms/terminator]
+* [Git](https://github.com/gentoo/gentoo/tree/master/x11-terms/terminator)
+* [Bugs](https://bugs.gentoo.org)
