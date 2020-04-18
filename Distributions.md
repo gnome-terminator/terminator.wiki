@@ -2,7 +2,7 @@ To keep an eye on distributions and their patches and issues I'm collecting a bu
 
 ## Debian
 
-Contact: @lazyfrosch
+Contact: [@lazyfrosch](https://github.com/lazyfrosch)
 
 * [Package Tracker](https://tracker.debian.org/pkg/terminator)
 * [Packaging Source](https://salsa.debian.org/python-team/applications/terminator)
@@ -17,7 +17,7 @@ Contact: @lazyfrosch
 
 ## Fedora
 
-Contact: @mattrose, @dmaphy
+Contact: [@mattrose](https://github.com/mattrose), [@dmaphy](https://github.com/dmaphy)
 
 * [Package Source](https://src.fedoraproject.org/rpms/terminator)
 * [Bugzilla](https://bugzilla.redhat.com/buglist.cgi?component=terminator&product=Fedora)
