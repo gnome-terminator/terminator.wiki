@@ -2,6 +2,8 @@ To keep an eye on distributions and their patches and issues I'm collecting a bu
 
 ## Debian
 
+Contact: @lazyfrosch
+
 * [Package Tracker](https://tracker.debian.org/pkg/terminator)
 * [Packaging Source](https://salsa.debian.org/python-team/applications/terminator)
 * [Bugs](https://bugs.debian.org/cgi-bin/pkgreport.cgi?repeatmerged=no&src=terminator)
@@ -15,10 +17,14 @@ To keep an eye on distributions and their patches and issues I'm collecting a bu
 
 ## Fedora
 
+Contact: @mattrose, @dmaphy
+
 * [Package Source](https://src.fedoraproject.org/rpms/terminator)
 * [Bugzilla](https://bugzilla.redhat.com/buglist.cgi?component=terminator&product=Fedora)
 
 ## Archlinux
+
+Contact: @grazzolini
 
 * [Package Info](https://www.archlinux.org/packages/community/any/terminator/)
 * [Git](https://git.archlinux.org/svntogit/community.git/tree/trunk?h=packages/terminator)
