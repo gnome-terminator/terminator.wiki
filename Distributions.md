@@ -17,3 +17,9 @@ To keep an eye on distributions and their patches and issues I'm collecting a bu
 
 * [Package Source](https://src.fedoraproject.org/rpms/terminator)
 * [Bugzilla](https://bugzilla.redhat.com/buglist.cgi?component=terminator&product=Fedora)
+
+## Archlinux
+
+* [Package Info](https://www.archlinux.org/packages/community/any/terminator/)
+* [Git](https://git.archlinux.org/svntogit/community.git/tree/trunk?h=packages/terminator)
+* [Bugs](https://bugs.archlinux.org/?project=5&string=terminator)
