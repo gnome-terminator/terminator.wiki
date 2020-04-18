@@ -32,6 +32,6 @@ Contact: [@grazzolini](https://github.com/grazzolini)
 
 ## Gentoo
 
-* [Package Info](https://packages.gentoo.org/packages/x11-terms/terminator]
+* [Package Info](https://packages.gentoo.org/packages/x11-terms/terminator)
 * [Git](https://github.com/gentoo/gentoo/tree/master/x11-terms/terminator)
 * [Bugs](https://bugs.gentoo.org)
