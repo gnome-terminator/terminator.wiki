@@ -1,5 +1,7 @@
 To keep an eye on distributions and their patches and issues I'm collecting a bunch of Links here.
 
+[![Packaging status](https://repology.org/badge/tiny-repos/terminator.svg)](https://repology.org/project/terminator/versions)
+
 ## Debian
 
 Contact: [@lazyfrosch](https://github.com/lazyfrosch)
@@ -35,3 +37,7 @@ Contact: [@grazzolini](https://github.com/grazzolini)
 * [Package Info](https://packages.gentoo.org/packages/x11-terms/terminator)
 * [Git](https://github.com/gentoo/gentoo/tree/master/x11-terms/terminator)
 * [Bugs](https://bugs.gentoo.org/buglist.cgi?quicksearch=x11-terms%2Fterminator)
+
+## Repology
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/terminator.svg)](https://repology.org/project/terminator/versions)
