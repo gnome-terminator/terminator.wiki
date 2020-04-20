@@ -38,6 +38,10 @@ Contact: [@grazzolini](https://github.com/grazzolini)
 * [Git](https://github.com/gentoo/gentoo/tree/master/x11-terms/terminator)
 * [Bugs](https://bugs.gentoo.org/buglist.cgi?quicksearch=x11-terms%2Fterminator)
 
+## OpenSUSE
+
+* [Package](https://build.opensuse.org/package/show/X11:terminals/terminator)
+
 ## Repology
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/terminator.svg)](https://repology.org/project/terminator/versions)
